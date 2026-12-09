@@ -1,0 +1,2 @@
+Always-move baseline: 67.90%
+Next-position prediction accuracy: 100.00%
